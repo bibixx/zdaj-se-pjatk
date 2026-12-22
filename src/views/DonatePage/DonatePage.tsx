@@ -79,8 +79,8 @@ export const DonatePage = () => (
           <li>
             Domena: domenę zdaj.se opłacam z własnej kieszeni (61,99 zł/rok), jednak cała platforma dostępna jest też
             pod adresem{' '}
-            <a className="link" href="https://zdaj-se-pjatk.bibixx.workers.dev">
-              https://zdaj-se-pjatk.bibixx.workers.dev
+            <a className="link" href="https://zdaj-se-pjatk.zdaj-se.workers.dev">
+              https://zdaj-se-pjatk.zdaj-se.workers.dev
             </a>
             , który dzięki Cloudflare jest utrzymywany za darmo.
           </li>
