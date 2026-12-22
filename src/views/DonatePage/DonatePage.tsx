@@ -77,7 +77,7 @@ export const DonatePage = () => (
             .
           </li>
           <li>
-            Domena: domenę zdaj.se opłacam z własnej kieszeni (61,99 zł/rok), jednak cała platforma dostępna jest też
+            Domena: domenę zdaj.se opłacam z własnej kieszeni (73,99 zł/rok), jednak cała platforma dostępna jest też
             pod adresem{' '}
             <a className="link" href="https://zdaj-se-pjatk.zdaj-se.workers.dev">
               https://zdaj-se-pjatk.zdaj-se.workers.dev
